@@ -2,7 +2,7 @@
   "name": "dari",
   "version": "0.1.0",
   "private": true,
-  "description": "다리(DARI) — 유학생 비자·체류 AI 도우미 (해커톤 MVP)",
+  "description": "다리(DARI) — 일본 유학 준비 도우미 (해커톤 시제품)",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
